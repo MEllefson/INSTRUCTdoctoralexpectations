@@ -5,7 +5,7 @@ date: "`r Sys.Date()`"
 site: bookdown::bookdown_site
 ---
 
-# Key Expectations for Doctoral Students
+# Key Expectations
 
 ## Follow INSTRUCT handbook guidance and policies
 * Familiarise yourself with the current handbook
